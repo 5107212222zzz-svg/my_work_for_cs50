@@ -1,0 +1,1 @@
+sqlite> SELECT AVG(energy) FROM songs;
